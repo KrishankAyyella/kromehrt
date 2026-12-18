@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KROMEHRT — 10 directions</title>
+<meta name="claude:search" content="A concept board of ten interactive brand directions for the music artist KROMEHRT, each one a live demo you can touch: a chrome anatomical heart, a heart engine you rev, liquid mercury, a barbed-wire halo, an iced-out chain pendant, black glass you break, a heartbeat rhythm toy, a strobing LED wall, red smoke and a chrome planet. You tag each idea for the opening, the songs, the toy or the logo and copy your mix.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+
+<header class="intro">
+  <h1>KROMEHRT</h1>
+  <p class="sub">10 directions, ranked</p>
+  <p class="how">Each one is live, so touch it, drag it and hold it. Under each, tag where it would go on the site: <b>Opening</b>, <b>Songs</b>, <b>Toy</b> or <b>Logo</b>. Your mix is built at the bottom.</p>
+  <a class="go" href="#p1">Start</a>
+</header>
+
+<main id="panels"></main>
+
+<section class="mix" id="mix">
+  <h2>Your mix</h2>
+  <div id="mixout"></div>
+  <div class="mixbtns">
+    <button type="button" id="copy">Copy my picks</button>
+    <button type="button" id="reset" class="ghost">Clear</button>
+  </div>
+  <p class="note">Paste your picks back to me in chat and I'll build the site from them. Album covers are placeholders until you send the real art.</p>
+</section>
+
+<button type="button" id="snd" class="snd" aria-pressed="true">Sound on</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="board.js"></script>
+</body>
+</html>

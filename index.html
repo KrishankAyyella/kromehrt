@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KROMEHRT — Official Site | Listen on SoundCloud, YouTube, Spotify & Apple Music</title>
+<meta name="claude:search" content="Official artist website for the rapper KROMEHRT: a chrome anatomical heart beating in red smoke that you tap and scroll into. Each song (TrapDoor, LOOKIN4U, PRIV!LEGED R!CH) is a full-screen strobing LED wall with its cover art, a built-in player and links to SoundCloud, YouTube, Spotify and Apple Music. Rage, Opium-style hip-hop artist site.">
+<meta name="description" content="KROMEHRT — rage / hip-hop artist. Stream TrapDoor, LOOKIN4U and PRIV!LEGED R!CH on SoundCloud, YouTube, Spotify and Apple Music.">
+<meta name="keywords" content="KROMEHRT, Krome HRT, TrapDoor, LOOKIN4U, PRIV!LEGED R!CH, Krome Heart, Chrome Heart rapper, KROMEHRT music, KROMEHRT SoundCloud, KROMEHRT YouTube, rage rap, hip-hop">
+<meta name="author" content="KROMEHRT">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050505">
+<link rel="canonical" href="https://kromehrt.com/">
+
+<!-- Social previews (iMessage, WhatsApp, Instagram DMs, X, Discord) -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="KROMEHRT">
+<meta property="og:title" content="KROMEHRT — Step inside the Chrome Heart">
+<meta property="og:description" content="Stream KROMEHRT on SoundCloud, YouTube, Spotify & Apple Music.">
+<meta property="og:url" content="https://kromehrt.com/">
+<meta property="og:image" content="https://kromehrt.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A chrome anatomical heart in red smoke with the name KROMEHRT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KROMEHRT — Step inside the Chrome Heart">
+<meta name="twitter:description" content="Stream KROMEHRT on SoundCloud, YouTube, Spotify & Apple Music.">
+<meta name="twitter:image" content="https://kromehrt.com/og.jpg">
+
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "KROMEHRT",
+  "alternateName": ["Krome HRT", "Krome Heart"],
+  "url": "https://kromehrt.com/",
+  "image": "https://kromehrt.com/og.jpg",
+  "genre": ["Hip-Hop", "Rap", "Rage"],
+  "sameAs": [
+    "https://soundcloud.com/krome-hrt",
+    "https://www.youtube.com/@KROMEHRT"
+  ],
+  "track": [
+    {"@type": "MusicRecording", "name": "TrapDoor", "image": "https://kromehrt.com/assets/covers/trapdoor.jpg", "datePublished": "2026-08-10", "url": "https://soundcloud.com/krome-hrt/trapdoor", "sameAs": "https://www.youtube.com/watch?v=vj6vrZ0xRsA"},
+    {"@type": "MusicRecording", "name": "LOOKIN4U", "image": "https://kromehrt.com/assets/covers/lookin4u.jpg", "datePublished": "2026-05-06", "url": "https://soundcloud.com/krome-hrt/lookin4u", "sameAs": "https://www.youtube.com/watch?v=Y5HBZwMV48w"},
+    {"@type": "MusicRecording", "name": "PRIV!LEGED R!CH", "image": "https://kromehrt.com/assets/covers/privileged-rich.jpg", "datePublished": "2026-04-03", "url": "https://soundcloud.com/krome-hrt/priv-leged-r-ch", "sameAs": "https://www.youtube.com/watch?v=HmSlaUmJxN4"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#top" class="logo" aria-label="KROMEHRT home">KROMEHRT</a>
+  <nav>
+    <a href="#music">Music</a>
+    <a href="#listen">Listen</a>
+    <button type="button" id="share" class="pill">Share</button>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="KROMEHRT">
+    <h1 class="name" data-text="KROMEHRT">
+      <span class="sr">KROMEHRT</span>
+      <span class="letters" aria-hidden="true"></span>
+    </h1>
+    <div class="cue" aria-hidden="true"><span>Scroll to go inside</span><i></i></div>
+  </section>
+
+  <!-- ============ DIVE ============ -->
+  <section class="dive" aria-label="Into the heart">
+    <div class="dive-stick">
+      <div id="dive-lines"></div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+
+  <!-- ============ TRACKS ============ -->
+  <section id="music" class="music" aria-label="Music">
+    <h2 class="sec-title"><span>The catalog</span><em id="trackcount">3 songs</em></h2>
+    <div id="chambers"></div>
+    <noscript>
+      <ul>
+        <li><a href="https://soundcloud.com/krome-hrt/trapdoor">TrapDoor</a> (<a href="https://www.youtube.com/watch?v=vj6vrZ0xRsA">YouTube</a>)</li>
+        <li><a href="https://soundcloud.com/krome-hrt/lookin4u">LOOKIN4U</a> (<a href="https://www.youtube.com/watch?v=Y5HBZwMV48w">YouTube</a>)</li>
+        <li><a href="https://soundcloud.com/krome-hrt/priv-leged-r-ch">PRIV!LEGED R!CH</a> (<a href="https://www.youtube.com/watch?v=HmSlaUmJxN4">YouTube</a>)</li>
+        <li><a href="https://soundcloud.com/krome-hrt">KROMEHRT on SoundCloud</a></li>
+        <li><a href="https://www.youtube.com/@KROMEHRT">KROMEHRT on YouTube</a></li>
+      </ul>
+    </noscript>
+  </section>
+
+  <!-- ============ LISTEN ============ -->
+  <section id="listen" class="listen" aria-label="Listen everywhere">
+    <h2 class="sec-title"><span>Pick your platform</span></h2>
+    <ul class="plats" id="plats"></ul>
+  </section>
+
+  <!-- ============ OUTRO ============ -->
+  <footer class="outro">
+    <p class="outro-name">KROMEHRT</p>
+    <div class="socials" id="socials"></div>
+    <p class="fine">© <span id="yr"></span> KROMEHRT. All rights reserved.</p>
+  </footer>
+</main>
+
+<!-- ============ PLAYER DRAWER ============ -->
+<aside id="player" aria-label="Player" aria-hidden="true">
+  <div class="pl-head">
+    <img id="pl-cover" alt="">
+    <div class="pl-meta"><b id="pl-title"></b><span>KROMEHRT</span></div>
+    <button type="button" id="pl-min" class="icon" aria-label="Minimise player">⌄</button>
+    <button type="button" id="pl-close" class="icon" aria-label="Close player">✕</button>
+  </div>
+  <div class="pl-tabs" role="tablist">
+    <button type="button" role="tab" data-src="soundcloud" id="tab-sc">SoundCloud</button>
+    <button type="button" role="tab" data-src="youtube" id="tab-yt">YouTube</button>
+  </div>
+  <div id="pl-frame"></div>
+  <p class="pl-note" id="pl-note"></p>
+</aside>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+
+
+<script src="js/config.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/heart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
