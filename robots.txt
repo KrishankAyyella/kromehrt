@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kromehrt.com/sitemap.xml
+Sitemap: https://krishankayyella.github.io/kromehrt/sitemap.xml

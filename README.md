@@ -10,7 +10,7 @@ Everything about the music lives in **`js/config.js`**:
 - **bpm / color / effect:** these set each song's heartbeat speed, glow colour and cover animation (`shatter`, `melt` or `split`).
 
 ## Before going live (SEO)
-Replace `https://kromehrt.com` with your real domain in `index.html`, `robots.txt`, `sitemap.xml` and `js/config.js`.
+Live at https://krishankayyella.github.io/kromehrt/. If you get a custom domain, replace that URL in `index.html`, `robots.txt`, `sitemap.xml` and `js/config.js`.
 Then add the site in Google Search Console and submit `sitemap.xml`.
 
 ## Deploy (free)

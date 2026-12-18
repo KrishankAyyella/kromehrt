@@ -13,7 +13,7 @@
 window.KROME = {
   artist: 'KROMEHRT',
   // Change once you own a domain (also update index.html <head>, robots.txt, sitemap.xml)
-  site: 'https://kromehrt.com',
+  site: 'https://krishankayyella.github.io/kromehrt',
 
   links: {
     soundcloud: 'https://soundcloud.com/krome-hrt',
